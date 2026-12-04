@@ -1,3 +1,3 @@
-Symbion 手机稿。从蓝色桌面首页收成 390×844，打开即是 Phone。
+Symbion 手机稿。这是单独的一版，不是桌面首页缩小。
 
 桌面稿仍在 https://lulu2467.github.io/symbion-web/H2-B-switching-twin-prototype.html
